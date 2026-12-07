@@ -4,11 +4,10 @@ collection: publications
 # permalink: /publications/2026-03-28-The-k-cycle-shuffling-with-repeated-cards
 excerpt: ''
 date: 2026-03-28
-venue: 'Electronic Journal of Probability, 31 (2026)'
+venue: 'Electronic Journal of Probability'
 arxivurl: 'https://arxiv.org/abs/2603.27433'
-paperurl: 'https://doi.org/10.1214/26-EJP1636'
-doi: '10.1214/26-EJP1636'
-citation: 'Jiahe Shen. The k-cycle shuffling with repeated cards. Electronic Journal of Probability, 31 (2026).'
+journalurl: 'https://projecteuclid.org/journals/electronic-journal-of-probability/volume-31/issue-none/The-k-cycle-shuffling-with-repeated-cards/10.1214/26-EJP1636.full'
 ---
 
-[arXiv](https://arxiv.org/abs/2603.27433) | [Journal](https://doi.org/10.1214/26-EJP1636)
+
+https://arxiv.org/abs/2603.27433
