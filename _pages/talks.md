@@ -7,6 +7,7 @@ author_profile: true
 
 ## Invited Talks and Seminars
 
+- Yale University, Yale Theory Student Seminar, Dec 2026
 - NYU Courant, Northeast Probability Seminar (lightning talk), Nov 2026 
 - University of Pennsylvania, Penn-Temple Probability and Combinatorics, Nov 2026
 - CUNY Graduate Center, Probability Seminar, Sep 2026
