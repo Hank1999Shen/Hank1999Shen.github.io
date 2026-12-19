@@ -18,3 +18,6 @@ be useful to others. Comments and corrections are very welcome.
 
 ### Drafts
 
+1. **The Szemerédi–Trotter theorem in positive characteristic**
+   [[PDF]](/files/new-paper.pdf)
+   (December 2026)
