@@ -14,3 +14,10 @@ The following drafts were developed with substantial assistance from AI. I have 
 1. **The Szemerédi–Trotter theorem in positive characteristic**
    [[PDF]](/files/ST-positive-characteristic.pdf)
    (December 2026)
+
+2. **Singularity of symmetric and alternating random matrices with finite complex support**
+   [[PDF]](/files/Singularity_of_symmetric_and_alternating_matrices.pdf)
+   (December 2026)
+
+
+
