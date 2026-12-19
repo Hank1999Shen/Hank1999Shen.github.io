@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Preliminary Research Drafts (AI-Assisted)"
+title: "Preliminary Manuscripts"
 permalink: /ai-drafts/
 author_profile: true
 ---
