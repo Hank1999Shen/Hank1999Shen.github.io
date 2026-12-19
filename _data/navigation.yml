@@ -9,6 +9,9 @@ main:
   - title: "Talks"
     url: /talks/    
 
+  - title: "AI Drafts"
+    url: /ai-drafts/
+
  # - title: "Teaching"
  #  url: /teaching/    
     
@@ -23,3 +26,5 @@ main:
     
  # - title: "Guide"
  #   url: /markdown/
+
+
